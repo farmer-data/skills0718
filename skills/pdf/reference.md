@@ -2,7 +2,7 @@
 
 This document contains advanced PDF processing features, detailed examples, and additional libraries not covered in the main skill instructions.
 
-## pypdfium2 Library (Apache/BSD License)
+## pypdfium2 Library
 
 ### Overview
 pypdfium2 is a Python binding for PDFium (Chromium's PDF library). It's excellent for fast PDF rendering, image generation, and serves as a PyMuPDF replacement.
@@ -45,7 +45,7 @@ for i, page in enumerate(pdf):
 
 ## JavaScript Libraries
 
-### pdf-lib (MIT License)
+### pdf-lib
 
 pdf-lib is a powerful JavaScript library for creating and modifying PDF documents in any JavaScript environment.
 
@@ -167,7 +167,7 @@ async function mergePDFs() {
 }
 ```
 
-### pdfjs-dist (Apache License)
+### pdfjs-dist
 
 PDF.js is Mozilla's JavaScript library for rendering PDFs in the browser.
 
@@ -599,14 +599,3 @@ def extract_text_with_ocr(pdf_path):
         text += pytesseract.image_to_string(image)
     return text
 ```
-
-## License Information
-
-- **pypdf**: BSD License
-- **pdfplumber**: MIT License
-- **pypdfium2**: Apache/BSD License
-- **reportlab**: BSD License
-- **poppler-utils**: GPL-2 License
-- **qpdf**: Apache License
-- **pdf-lib**: MIT License
-- **pdfjs-dist**: Apache License
